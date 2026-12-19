@@ -1,0 +1,12 @@
+{
+    "name": "websiteamrani",
+    "version": "1.0.0",
+    "description": "Dr. Amrani Samir - Dental Clinic CMS",
+    "main": "index.php",
+    "scripts": {
+        "dev": "C:\\xampp\\php\\php.exe -d extension_dir=\"C:\\xampp\\php\\ext\" -S localhost:8000"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
